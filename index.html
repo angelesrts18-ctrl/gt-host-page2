@@ -3,169 +3,135 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GT Host Page</title>
+<title>Support My Journey</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
-body {
+* {
     margin: 0;
-    font-family: Georgia, serif;
-    background: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.95)),
-    url('https://images.unsplash.com/photo-1507692049790-de58290a4334');
-    background-size: cover;
-    background-attachment: fixed;
-    color: #1f2e3d;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
-.container {
-    max-width: 900px;
-    margin: auto;
-    padding: 40px 20px;
+body {
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
 }
 
-.header {
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 60px 20px;
     text-align: center;
-    margin-bottom: 20px;
 }
 
-.header h1 {
-    font-size: 24px;
-    letter-spacing: 2px;
-    color: #2c3e50;
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
 }
 
-.campaign-title {
-    text-align: center;
-    font-size: 38px;
-    margin: 20px 0;
-    font-weight: normal;
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
 }
 
-.info {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.info p {
-    margin: 5px 0;
-}
-
-.section {
-    margin-bottom: 25px;
-}
-
-.section h2 {
-    margin-bottom: 8px;
-}
-
-.box {
-    background-color: #f3e9d7;
-    padding: 15px;
-    border-radius: 6px;
-    border: 1px solid #e0d5c2;
-}
-
-.footer {
-    text-align: center;
-    margin-top: 40px;
-    font-style: italic;
-}
-
-.button {
-    display: block;
-    width: 320px;
-    margin: 30px auto;
-    padding: 15px;
-    text-align: center;
-    background-color: #2e8b57;
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+    background: #ff7a18;
     color: white;
     text-decoration: none;
-    font-size: 18px;
-    border-radius: 8px;
+    border-radius: 50px;
+    font-weight: 600;
     transition: 0.3s;
 }
 
-.button:hover {
-    background-color: #256f46;
+.btn:hover {
+    background: #e66900;
+}
+
+.section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+}
+
+.progress-container {
+    background: #ddd;
+    border-radius: 50px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress-bar {
+    height: 20px;
+    width: 35%; /* Cambia esto según tu progreso */
+    background: #1e3c72;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #1e3c72;
+    color: white;
+    margin-top: 60px;
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
-
-<div class="header">
-<h1>GT Host Page</h1>
-</div>
-
-<div class="campaign-title">
-Help, Short on Rent and Bills
-</div>
-
-<div class="info">
-<p><strong>Name:</strong> Rashell T.</p>
-<p><strong>Location:</strong> United States, Pennsylvania</p>
-<p><strong>Contact:</strong> angelesrts18@gmail.com</p>
-<p><strong>Campaign Link:</strong> https://gofund.me/a5b730153</p>
-</div>
+<header>
+    <h1>Help Me Rebuild & Move Forward</h1>
+    <p>Your support can truly change my life.</p>
+    <a href="PEGA_AQUI_TU_LINK_DE_GOFUNDME" class="btn" target="_blank">Donate Now</a>
+</header>
 
 <div class="section">
-<h2>1. Purpose of the Campaign</h2>
-<div class="box">
-The main objective for this campaing is to help with the urgent personal expenses to get though eeach day while Rashell is looking for better opportunities and studying
-</div>
-</div>
 
-<div class="section">
-<h2>2. Personal Context & Current Situation</h2>
-<div class="box">
-The funds are needed to solely cover urgent personal expenses since the company that I am working for is going through a hard moment and the payment is very low since I work as a contractor 
-</div>
-</div>
+    <div class="card">
+        <h2>My Story</h2>
+        <p>
+            I am currently working hard to improve my situation while studying and building a better future. 
+            This page was created to be fully transparent about my journey and goals.
+        </p>
+    </div>
 
-<div class="section">
-<h2>3. Recovery Plan</h2>
-<div class="box">
-I am actively studying for certification and working toward better employment opportunities to achieve long termfinancial stability.
-</div>
-</div>
+    <div class="card">
+        <h2>Fundraising Goal</h2>
+        <p>Goal: $6,000</p>
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+        <p style="margin-top:15px;">$2,100 raised so far.</p>
+    </div>
 
-<div class="section">
-<h2>4. Specific Use of Funds</h2>
-<div class="box">
-- $2,500 credit card balance used for essential daily needs.<br>
-- $244 phone bill payment plan.<br>
-- Rent.<br>
-- Groceries.<br>
-- Medical insurance.<br>
-</div>
-</div>
-
-<div class="section">
-<h2>5. Transparency & Accountability</h2>
-<div class="box">
-The transparecy from the funds will be showed at the campaign's GoFundMe website and I commit to using all funds responsibly and only for the purpose stated.
-</div>
-</div>
-
-<div class="section">
-<h2>6. Formal Request</h2>
-<div class="box">
-I respectfully request approval to share this campaign within the Seventh-Day Adventist Church community.
-</div>
-</div>
-
-<div class="footer">
-<p>I sincerely appreciate any support and consideration.</p>
-<p>With respect and gratitude,</p>
-<p><strong>Rashell</strong></p>
-</div>
-
-<a href="[Insert GoFundMe Link]" class="button">
-Visit the GoFundMe Campaign
-</a>
+    <div class="card">
+        <h2>How Funds Will Be Used</h2>
+        <ul>
+            <li>Pay outstanding debt</li>
+            <li>Transportation & stability expenses</li>
+            <li>Certification & career advancement</li>
+        </ul>
+    </div>
 
 </div>
+
+<footer>
+    © 2026 | Thank you for your support 🤍
+</footer>
 
 </body>
 </html>
